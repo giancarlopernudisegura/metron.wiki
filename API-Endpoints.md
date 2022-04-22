@@ -11,8 +11,8 @@ api/
 │  │  ├─ [assignmentId]
 │  ├─ courses*/
 │  │  ├─ [courseId]*/
-│  │  ├─ staff
-│  │  ├─ students
+│  │  │ ├─ staff
+│  │  │ ├─ students
 │  ├─ user
 ├─ programs
 

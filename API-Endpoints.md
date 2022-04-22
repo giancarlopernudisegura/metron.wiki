@@ -1,3 +1,4 @@
+## Endpoint Tree
 The following is the tree structure of the API endpoints.
 
 _Note: any nodes with an asterix imply that there's also an index endpoint._
@@ -17,6 +18,7 @@ api/
 
 ```
 
+## Endpoint Table
 For more information, check the following table.
 | URI | Methods| Auth Required | Description | Detail Links |
 | ----------- |----------- | ----------- | ----------- | ----------- |

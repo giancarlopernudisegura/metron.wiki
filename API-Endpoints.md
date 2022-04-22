@@ -20,16 +20,16 @@ api/
 
 ## Endpoint Table
 For more information, check the following table.
-| URI | Methods| Authentication Required | Description | Detail Links |
-| --- |------- | ----------------------- | ----------- | ------------ |
-|`/api/programs`|GET||Get all programs available on the server.||
-|`/api/data/user`|GET|✔|Get user information from the DB.||
-|`/api/data/assignments`|GET, POST|✔|Get all assignments. Create a new assignment.||
-|`/api/data/assignments/[assignmentId]`|GET|✔|Get a specific assignment.||
-|`/api/data/courses`|GET, POST|✔|Get all courses, Create a new course.||
-|`/api/data/courses/[courseId]`|GET|✔|Get a specific course.||
-|`/api/data/courses/[courseId]/students`|GET, POST, DELETE|✔|Get, create, and delete a specific course's students.||
-|`/api/data/courses/[courseId]/staff`|GET, POST, DELETE|✔|Get, create, and delete a specific course's teaching staff.||
+| URI | Methods| Authentication Required | Description |
+| --- |------- | ----------------------- | ----------- |
+|`/api/programs`|[GET](#get-apiprograms)||Get all programs available on the server.|
+|`/api/data/user`|[GET](#get-apidatauser)|✔|Get user information from the DB.|
+|`/api/data/assignments`|[GET](#get-apidataassignments), [POST](#post-apidataassignments)|✔|Get all assignments. Create a new assignment.|
+|`/api/data/assignments/[assignmentId]`|[GET](#get-apidataassignmentsassignmentid)|✔|Get a specific assignment.|
+|`/api/data/courses`|[GET](#get-apidatacourses), [POST](#post-apidatacourses)|✔|Get all courses, Create a new course.|
+|`/api/data/courses/[courseId]`|[GET](#get-apidatacoursescourseid)|✔|Get a specific course.|
+|`/api/data/courses/[courseId]/students`|[GET](#get-apidatacoursescourseidstudents), [POST](#post-apidatacoursescourseidstudents), [DELETE](#delete-apidatacoursescourseidstudents)|✔|Get, create, and delete a specific course's students.|
+|`/api/data/courses/[courseId]/staff`|[GET](#get-apidatacoursescourseidstaff), [POST](#post-apidatacoursescourseidstaff), [DELETE](#delete-apidatacoursescourseidstaff)|✔|Get, create, and delete a specific course's teaching staff.|
 
 ## Endpoint Details
 ### GET `/api/programs`
@@ -227,6 +227,7 @@ For more information, check the following table.
 		}
 	]
 }
+```
 
 ### POST `/api/data/courses/[courseId]/staff`
 **Request**
@@ -249,6 +250,7 @@ For more information, check the following table.
 		}
 	]
 }
+```
 
 ### DELETE `/api/data/courses/[courseId]/staff`
 **Response**
@@ -256,3 +258,4 @@ For more information, check the following table.
 {
 	teachingStaff: ["user1@example.com", ...]
 }
+```
